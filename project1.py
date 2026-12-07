@@ -1,1 +1,6 @@
-name = input (" What is your name?")
+name = input ("What is your name?")
+print (f"heyy {name}and welcome to ct8")
+print("Hi! I am London, and today I am gonna talk to you about dance") 
+input(f"Before we start I wanted to know do you do any sports?")
+input ("Nice! do you think dance is a sport or an art?")
+awnser = input("why do you think that?")
